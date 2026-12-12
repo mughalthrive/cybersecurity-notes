@@ -1,4 +1,4 @@
 # Cybersecurity Notes
-Journey of Cybersecurity...
+The Journey of Cybersecurity
 <br>
-by Muhammad Ibrahim, 2026...
+**By Muhammad Ibrahim | 2026**
