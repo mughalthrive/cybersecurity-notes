@@ -1,2 +1,2 @@
-# cybersecurity-notes
+# Cybersecurity Notes
 Journey of Cybersecurity...
