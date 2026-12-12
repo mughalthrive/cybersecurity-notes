@@ -1,5 +1,3 @@
-<div align="center">
-
 # Cybersecurity Notes
 
 ### The Journey of Cybersecurity
@@ -7,8 +5,6 @@
 **By Muhammad Ibrahim | 2026**
 
 *From beginner to cybersecurity expert in 2 years*
-
-</div>
 
 ---
 
