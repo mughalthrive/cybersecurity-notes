@@ -1,34 +1,41 @@
+<div align="center">
+
 # Cybersecurity Notes
 
-**The Journey of Cybersecurity**
-*By Muhammad Ibrahim | 2026*
+### The Journey of Cybersecurity
+
+**By Muhammad Ibrahim | 2026**
+
+*From beginner to cybersecurity expert in 2 years*
+
+</div>
 
 ---
 
-## Roadmap: Becoming a Cybersecurity Expert in 2 Years
-
-A structured 7-phase path to learn cybersecurity, with continuous learning throughout.
+## The 7-Phase Roadmap
 
 ### Phase 1: Foundation
-Build the core technical base.
+**Start strong.** Build the base that every skill after this depends on.
 
 ### Phase 2: Programming & Full Stack
-Learn programming and full-stack development.
+**Think like a builder.** Learn how applications are made, so you can see how they break.
 
 ### Phase 3: Security Concepts
-Understand the core concepts of cybersecurity.
+**Think like a defender.** Understand threats, risks, and how systems are protected.
 
 ### Phase 4: Hands-On Tools & Practice
-Learn the tools and practice them in real scenarios.
+**Learn by doing.** Turn knowledge into real, practical skill.
 
 ### Phase 5: Specialization
-Choose one area to specialize in, and keep the basics of the rest.
+**Pick one, master it.** Go deep in a single area while keeping the basics of the rest.
 
 ### Phase 6: Professional Skills
-Develop the skills needed to work professionally.
+**Become employable.** Work, communicate, and act like a true professional.
 
 ### Phase 7: Job & Career
-Prepare for jobs and build a career.
+**Launch your career.** Turn your skills into real opportunities.
 
-### Always Keep Learning
-Cybersecurity keeps evolving, so learning never stops.
+---
+
+## Always Keep Learning
+**Never stop.** Cybersecurity changes every day, and so should you.
